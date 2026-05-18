@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "1094239535773",
+    "project_id": "b2b-company-26b7e",
+    "storage_bucket": "b2b-company-26b7e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1094239535773:android:15a743afdd0adc5680ca74",
+        "android_client_info": {
+          "package_name": "com.example.customer_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1094239535773-niceihm8j51pr3k68kok6lqo1vplu4nu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDG6ezKzlmSEStd3ajvUtfiFfkavRB12dY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1094239535773-niceihm8j51pr3k68kok6lqo1vplu4nu.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1094239535773-t1vvdf8t38ok52lqe3onp7438o7jjirj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.customerApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
